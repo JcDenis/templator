@@ -27,7 +27,7 @@ class Pager
             return (new Div());
         }
 
-        $p_url       = App::backend()->getPageURL();
+        $page_url    = App::backend()->getPageURL();
         $fname       = $f->basename;
         $count       = '';
         $params      = [];
