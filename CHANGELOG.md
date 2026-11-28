@@ -1,3 +1,7 @@
+templator 1.13 - 2026.11.28
+===========================================================
+* [refactor] Rename a local variable named like a deprecated Dotclear global (false positive of compatibility checks)
+
 templator 1.12 - 2026.11.22
 ===========================================================
 * [compat] Use adminFiltersListsV3 behavior, require Dotclear 2.40
