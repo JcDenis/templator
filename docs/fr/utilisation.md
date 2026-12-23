@@ -16,7 +16,7 @@ _templator_ (« Moteur de templates ») permet de créer des templates suppléme
 
 ## Avant de commencer
 
-Les templates sont enregistrés dans le dossier `public/other-templates` de votre blog, qui doit être accessible en écriture. Le réglage système `media_exclusion` ne doit plus contenir `html` (dans **Système › about:config › system › media_exclusion**), sinon les fichiers `.html` ne sont pas listés.
+Les templates sont enregistrés dans le dossier `public/other-templates` de votre blog, qui doit être accessible en écriture. Il n'y a rien d'autre à régler : les templates sont listés quel que soit le réglage `media_exclusion` du blog.
 
 ## Le menu du plugin
 
@@ -26,7 +26,7 @@ Le menu **Plugins › Moteur de templates** ouvre la page d'accueil du plugin, a
 
 ## Créer un template
 
-Cliquez sur **Nouveau template**. Le premier champ (intitulé **Titre**) choisit le modèle de départ : **Template vide**, `post.html`, `page.html` (avec le plugin Pages) ou `category.html` (si le blog a des catégories). Saisissez ensuite le **Nom de fichier**, sans `.html`.
+Cliquez sur **Nouveau template**. Le premier champ (intitulé **Template source**) choisit le modèle de départ : **Template vide**, `post.html`, `page.html` (avec le plugin Pages) ou `category.html` (si le blog a des catégories). Saisissez ensuite le **Nom de fichier**, sans `.html`.
 
 ![Nouveau template](img/nouveau-template-rempli.png)
 
